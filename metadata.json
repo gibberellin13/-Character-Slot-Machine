@@ -1,0 +1,5 @@
+{
+  "name": "Character Slot Machine",
+  "description": "A fun, casino-style random character generator that spins through four categories of personality and background traits to create unique character concepts.",
+  "requestFramePermissions": []
+}
